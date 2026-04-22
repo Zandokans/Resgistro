@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario de registro de usuario seguro y eficiente">
+    <title>Registro de Usuario | Sistema Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <section class="card">
+            <form id="registroForm" novalidate>
+                <header>
+                    <h3>Registro de Usuario</h3>
+                    <p class="subtitle">Únete a nuestra plataforma premium</p>
+                </header>
+                
+                <div class="input-group">
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" id="nombre" placeholder="Ej. Juan Pérez" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="correo">Correo Electrónico</label>
+                    <input type="email" id="correo" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="direccion">Dirección</label>
+                    <input type="text" id="direccion" placeholder="Calle Falsa 123" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Contraseña</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                    <small class="hint">Min. 8 caracteres, 1 mayúscula y 1 número</small>
+                </div>
+
+                <button type="submit" id="btnRegistrar">Registrarse</button>
+                
+                <p id="mensaje" role="alert" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="users-section">
+            <h4>Usuarios Registrados</h4>
+            <div id="usuariosLista" class="users-grid">
+                <!-- Se llenará dinámicamente -->
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
